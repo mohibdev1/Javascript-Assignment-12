@@ -42,24 +42,27 @@
       </span>
     </p>
 
-    <button onclick="readMore()" id="btn">Read More</button>
+    <button class="btn" onclick="readMore()" id="btn">Read More</button>
   </div>
 
  <h2>Q3: Student Registration</h2>
-
+   <div class="box2">
   <form onsubmit="addStudent(); return false;">
-    Name: 
+
+    <label for="name">Name:</label>
     <input type="text" id="name" required>
     <br><br>
-    Age: 
+    <label for="age">Age:</label>
     <input type="number" id="age" required>
     <br><br>
-    Class: 
+    <label for="className">Class:</label>
     <input type="text" id="className" required>
     <br><br>
+    <div class="btn-center">
     <button type="submit">Add Student</button>
+    </div>
   </form>
-
+   </div>
   <table id="studentTable">
     <tr>
       <th>Name</th>
